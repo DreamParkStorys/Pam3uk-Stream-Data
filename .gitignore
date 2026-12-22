@@ -1,0 +1,10 @@
+# Gizli anahtar ve yerel araclar (repoya girmez)
+_private/
+tools/
+*.json
+*.m3u
+*.m3u8
+*.apk
+*.idsig
+*.log
+__pycache__/
